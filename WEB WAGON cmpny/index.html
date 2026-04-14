@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB WAGON — Crafting Digital Experiences</title>
+    <meta name="description" content="WEB WAGON builds stunning, high-performance websites and digital products. Transform your online presence with our expert web development services.">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════ SPLASH SCREEN ═══════════════ -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-dragon">
+                <img src="assets/logo.png" alt="WEB WAGON Dragon" class="splash-dragon-img">
+            </div>
+            <h1 class="splash-title">
+                <span class="splash-letter" style="--i:0">W</span>
+                <span class="splash-letter" style="--i:1">E</span>
+                <span class="splash-letter" style="--i:2">B</span>
+                <span class="splash-spacer"></span>
+                <span class="splash-letter" style="--i:3">W</span>
+                <span class="splash-letter" style="--i:4">A</span>
+                <span class="splash-letter" style="--i:5">G</span>
+                <span class="splash-letter" style="--i:6">O</span>
+                <span class="splash-letter" style="--i:7">N</span>
+            </h1>
+            <div class="splash-tagline">Crafting Digital Excellence</div>
+            <div class="splash-loader">
+                <div class="splash-loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════ MAIN WEBSITE ═══════════════ -->
+    <div id="main-site" class="hidden">
+
+        <!-- Navigation -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="nav-logo">
+                    <img src="assets/logo.png" alt="WEB WAGON" class="nav-logo-img">
+                    <span class="nav-logo-text">WEB WAGON</span>
+                </a>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- ═══════════ HERO SECTION ═══════════ -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-effects">
+                <div class="hero-orb hero-orb-1"></div>
+                <div class="hero-orb hero-orb-2"></div>
+                <div class="hero-orb hero-orb-3"></div>
+                <div class="hero-grid"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-logo-wrapper">
+                    <img src="assets/logo.png" alt="WEB WAGON Logo" class="hero-logo" id="hero-logo">
+                    <div class="hero-logo-glow"></div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-title-line">WEB</span>
+                    <span class="hero-title-line accent">WAGON</span>
+                </h1>
+                <p class="hero-subtitle">We craft stunning websites & digital products that drive results.</p>
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary">View Our Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- ═══════════ ABOUT SECTION ═══════════ -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Who We Are</span>
+                    <h2 class="section-title">About <span class="accent">WEB WAGON</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-block reveal-left">
+                        <h3 class="about-heading">Driving Digital Innovation</h3>
+                        <p class="about-description">
+                            At <strong>WEB WAGON</strong>, we specialize in creating high-quality, visually stunning websites and digital solutions that transform your online presence. From sleek portfolios to powerful web applications, we bring ideas to life with cutting-edge technology and pixel-perfect design.
+                        </p>
+                        <p class="about-description">
+                            Our mission is simple — deliver premium digital products that not only look incredible but perform flawlessly. Every project we undertake is crafted with attention to detail, ensuring your brand stands out in the digital landscape.
+                        </p>
+                    </div>
+                    <div class="about-stats reveal-right">
+                        <div class="stat-card stat-card-solo">
+                            <div class="stat-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <div class="stat-number" data-count="100">0</div>
+                            <div class="stat-label">% Dedication</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="services-grid">
+                    <div class="service-card reveal-up" style="--delay: 0">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>High-performance, responsive websites built with modern technologies and best practices.</p>
+                    </div>
+                    <div class="service-card reveal-up" style="--delay: 1">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                        <p>Pixel-perfect interfaces that captivate users and deliver exceptional digital experiences.</p>
+                    </div>
+                    <div class="service-card reveal-up" style="--delay: 2">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h4>Full-Stack Solutions</h4>
+                        <p>End-to-end digital solutions from database architecture to stunning front-end interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ PROJECTS SECTION ═══════════ -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Our Portfolio</span>
+                    <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">A showcase of our finest work — websites and digital products we've crafted with passion.</p>
+                </div>
+
+                <!-- Layer 1 — Continuous sliding carousel -->
+                <div class="project-layer">
+                    <h3 class="layer-title"><span class="layer-number">01</span> Recent Builds</h3>
+                    <div class="slider-wrapper">
+                        <div class="slider-track" id="slider-layer-1">
+                            <!-- First set -->
+                            <div class="slider-card">
+                                <img src="assets/project1.png" alt="NemiSEC - Services Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Web Architecture</span>
+                                    <h4>NemiSEC — Services</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project2.png" alt="NemiSEC - Verification Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Dark Theme</span>
+                                    <h4>NemiSEC — Verification</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project3.png" alt="NemiSEC - Hero Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Cybersecurity</span>
+                                    <h4>NemiSEC — Landing Page</h4>
+                                </div>
+                            </div>
+                            <!-- Duplicate set for seamless looping -->
+                            <div class="slider-card">
+                                <img src="assets/project1.png" alt="NemiSEC - Services Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Web Architecture</span>
+                                    <h4>NemiSEC — Services</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project2.png" alt="NemiSEC - Verification Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Dark Theme</span>
+                                    <h4>NemiSEC — Verification</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project3.png" alt="NemiSEC - Hero Section" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Cybersecurity</span>
+                                    <h4>NemiSEC — Landing Page</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layer 2 — Client Projects -->
+                <div class="project-layer">
+                    <h3 class="layer-title"><span class="layer-number">02</span> Client Projects</h3>
+                    <div class="slider-wrapper">
+                        <div class="slider-track reverse" id="slider-layer-2">
+                            <!-- First set -->
+                            <div class="slider-card">
+                                <img src="assets/project4.png" alt="Portfolio - Splash Screen" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Minimal Design</span>
+                                    <h4>Portfolio — Splash Screen</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project5.png" alt="Sivadath Portfolio - Hero" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Portfolio</span>
+                                    <h4>Sivadath — Hero Section</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project6.png" alt="Sivadath Portfolio - Services" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Services</span>
+                                    <h4>Sivadath — Services & Contact</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project7.png" alt="Sivadath Portfolio - About & Skills" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">About & Skills</span>
+                                    <h4>Sivadath — About Section</h4>
+                                </div>
+                            </div>
+                            <!-- Duplicate set for seamless looping -->
+                            <div class="slider-card">
+                                <img src="assets/project4.png" alt="Portfolio - Splash Screen" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Minimal Design</span>
+                                    <h4>Portfolio — Splash Screen</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project5.png" alt="Sivadath Portfolio - Hero" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Portfolio</span>
+                                    <h4>Sivadath — Hero Section</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project6.png" alt="Sivadath Portfolio - Services" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Services</span>
+                                    <h4>Sivadath — Services & Contact</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project7.png" alt="Sivadath Portfolio - About & Skills" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">About & Skills</span>
+                                    <h4>Sivadath — About Section</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layer 3 — Coming Soon -->
+                <div class="project-layer">
+                    <h3 class="layer-title"><span class="layer-number">03</span> Experimental</h3>
+                    <div class="slider-wrapper">
+                        <div class="slider-track" id="slider-layer-3">
+                            <!-- First set -->
+                            <div class="slider-card">
+                                <img src="assets/project8.png" alt="Liquid Glass - Welcome Interface" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Glassmorphism</span>
+                                    <h4>Welcome Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project9.png" alt="Liquid Glass - Mobile UI" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Mobile UI</span>
+                                    <h4>App Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project10.png" alt="Liquid Glass - Desktop Interface" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Liquid OS</span>
+                                    <h4>Desktop Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project11.png" alt="Liquid Glass - Hero Layout" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Typography</span>
+                                    <h4>Hero Layout</h4>
+                                </div>
+                            </div>
+                            <!-- Duplicate set for seamless looping -->
+                            <div class="slider-card">
+                                <img src="assets/project8.png" alt="Liquid Glass - Welcome Interface" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Glassmorphism</span>
+                                    <h4>Welcome Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project9.png" alt="Liquid Glass - Mobile UI" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Mobile UI</span>
+                                    <h4>App Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project10.png" alt="Liquid Glass - Desktop Interface" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Liquid OS</span>
+                                    <h4>Desktop Interface</h4>
+                                </div>
+                            </div>
+                            <div class="slider-card">
+                                <img src="assets/project11.png" alt="Liquid Glass - Hero Layout" loading="lazy">
+                                <div class="slider-card-overlay">
+                                    <span class="project-tag">Typography</span>
+                                    <h4>Hero Layout</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ═══════════ CONTACT SECTION ═══════════ -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="accent">Us</span></h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Ready to start your next project? Reach out and let's build something amazing together.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <a href="https://www.instagram.com/web_wagon" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-instagram">
+                        <div class="contact-icon instagram-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </div>
+                        <h4>Instagram</h4>
+                        <p>@web_wagon</p>
+                        <span class="contact-arrow">→</span>
+                    </a>
+
+                    <a href="mailto:info@webwagon.com" class="contact-card" id="contact-email">
+                        <div class="contact-icon email-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <h4>Gmail</h4>
+                        <p>info@webwagon.com</p>
+                        <span class="contact-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════ FOOTER ═══════════ -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.png" alt="WEB WAGON">
+                    <span>WEB WAGON</span>
+                </div>
+                <p class="footer-text">Crafting Digital Excellence</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copy">&copy; 2026 WEB WAGON. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
